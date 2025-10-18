@@ -1,3 +1,7 @@
 body { font-family: system-ui, sans-serif; line-height: 1.5; margin: 2rem; }
 nav ul { display: flex; gap: 1rem; list-style: none; padding: 0; }
 #cta { padding: 0.5rem 1rem; border: 1px solid #333; background: white; }
+
+/* signup banner */
+#signup-banner { border: 1px dashed #666; padding: 1rem; margin: 1rem 0 2rem 0; }
+#signup-banner form { display: flex; gap: 0.5rem; }
